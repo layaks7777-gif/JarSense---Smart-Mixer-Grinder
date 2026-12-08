@@ -1,5 +1,4 @@
 # JarSense---Smart-Mixer-Grinder
-This respository is about the JarSense, an Adaptive Resonance-Control Smart Mixer Grinder which can be used for Noise reduction
  * Smart Mixer Grinder - ESP32 firmware (Rev A prototype)
  *
  * Driver: BTS7960 / IBT-2 module (one direction only)
